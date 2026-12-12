@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>蝶翼图鉴 · 三种蝴蝶的辨识笔记｜成人百科导航</title><meta name="description" content="从蓝闪蝶、帝王蝶和金凤蝶的插画辨认翅脉、斑点与尾突，附自然观察资源及独立成人百科入口。">
+<meta property="og:title" content="蝶翼图鉴 · 三种蝴蝶的辨识笔记"><meta property="og:description" content="从蓝闪蝶、帝王蝶和金凤蝶的插画辨认翅脉、斑点与尾突，附自然观察资源及独立成人百科入口。"><meta property="og:image" content="./blue.png">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font:16px/1.65 Arial,"Microsoft YaHei","PingFang SC",sans-serif;background:var(--paper);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+button,input{font:inherit;cursor:pointer;color:inherit}
+button{background:none;border:0;padding:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+img{display:block;width:100%}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.25}
+h2{font-size:clamp(24px,2.1vw,34px)}
+.wrap{width:min(89%,1280px);margin-inline:auto}
+header,nav,.brand,.primary,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{min-height:84px;gap:12px}
+nav{gap:clamp(20px,3vw,52px);font-size:15px;font-weight:bold}
+.brand{font-size:22px;font-weight:900;gap:10px}
+.brand svg{width:42px;height:42px}
+.primary{gap:10px;padding:10px 20px;font-weight:700}
+.primary small{font:700 12px Arial;border:1px solid;border-radius:4px;padding:2px 4px}
+.out{width:17px;height:17px;flex:none}
+footer{padding-block:26px;border-top:1px solid;font-size:14px;gap:12px;flex-wrap:wrap}
+footer a{font-weight:bold}
+section{min-width:0}
+.resource{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.resource b{display:block;font-size:17px}
+.resource span{font-size:14px}
+button:hover{filter:brightness(.92)}
+@media(max-width:760px){.wrap{width:90%}
+header{min-height:70px}
+.brand{font-size:18px;gap:5px}
+.brand svg{width:32px;height:32px}
+.primary{padding:9px 11px;gap:6px;font-size:14px}
+nav>a:not(.primary){display:none}
+.primary .out{display:none}
+footer{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+}
+
+:root{--paper:#f5f6ee;--ink:#284738;--line:#acb99e;--serif:"Songti SC","STSong","SimSun",serif}
+header{border-bottom:1px solid var(--line)}
+.brand{font:700 24px var(--serif);letter-spacing:.1em}
+.primary{background:#284738;color:#f5f6ee;border-radius:40px}
+h1,h2,h3{font-family:var(--serif)}
+.atlas{display:grid;grid-template-columns: minmax(155px,18%) 1fr 24%;gap:4%;padding:clamp(40px,5.5vw,94px) 0;align-items:center}
+h1{font-size:clamp(24px,2.15vw,35px);letter-spacing:.09em;margin-bottom:20px}
+.index button{display:flex;align-items:center;gap:12px;padding:18px 8px;width:100%;border-bottom:1px solid var(--line);text-align:left;font-size:17px}
+.index img{width:40%;aspect-ratio:1.38;object-fit:contain;mix-blend-mode:multiply}
+.index [aria-pressed=true]{background:#d9e5ce;font-weight:bold;box-shadow:inset 3px 0 var(--ink)}
+.index button:hover{background:#e8eddf}
+.plate{display:grid;justify-items:center;gap:22px;position:relative}
+.art{width:100%;padding:4%;aspect-ratio:1.32;object-fit:contain;mix-blend-mode:multiply}
+.plate:before,.plate:after{content:"";position:absolute;width:26px;height:26px;border:solid #8a9a78;border-width:1px 0 0 1px;top:0;left:0}
+.plate:after{inset:auto 0 50px auto;transform:rotate(180deg)}
+.plate figcaption{font:italic 17px/1.6 Georgia;color:#536940;display:flex;align-items:center;gap:22px}
+.plate button{border-radius:50%;border:1px solid #92a182;width:42px;height:42px;font:21px Georgia}
+.plate button:hover{background:#d9e5ce}
+.note h2{font-size:clamp(38px,3.5vw,58px);font-weight:normal;letter-spacing:.07em}
+.note i{font:italic clamp(19px,1.65vw,26px) Georgia;color:#536940}
+.note h3{font-size:22px;margin:26px 0 10px;border-top:1px solid var(--line);padding-top:26px}
+.note p{line-height:1.9}
+.note a{margin-top:22px;display:inline-flex;align-items:center;gap:9px;color:#874726;font-weight:bold;font-size:15px}
+.note small{display:block;font-size:14px;color:#536940;margin-bottom:10px}
+.field{background:#e1e9d9}
+.guide{display:grid;grid-template-columns:1fr 2fr;gap:5%;padding-block:50px}
+.guide p{margin-top:16px}
+.more{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.resource{padding:14px 0}
+.resource b{font-size:18px}
+footer{border:0}
+
+@media(max-width:980px){.atlas{grid-template-columns:1fr 1fr;gap:36px}
+.index{grid-column:1/-1;display:flex;align-items:center;gap:16px}
+.index h1{white-space:nowrap;margin:0}
+.index button{justify-content:center;padding:10px 4px}
+.index img{width:52px}
+.guide{grid-template-columns:1fr;gap:18px}
+}
+
+@media(max-width:760px){.brand{font-size:19px}
+.index{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.index h1{grid-column:1/-1;margin-bottom:8px}
+.index button{flex-direction:column;gap:5px;font-size:15px}
+.index [aria-pressed=true]{box-shadow:inset 0 -3px var(--ink)}
+.atlas{grid-template-columns:1fr;gap:26px;padding-block:28px 42px}
+.plate{gap:8px}
+.art{max-height:330px}
+.note h2{display:inline-block;font-size:33px}
+.note i{margin-left:12px;font-size:17px}
+.note h3{margin:15px 0 6px;padding-top:15px;font-size:20px}
+.note a{margin-top:14px}
+.more{grid-template-columns:1fr}
+.guide{padding-block:34px}
+.guide p{margin-top:8px}
+.plate:after{bottom:48px}
+}
+
+</style></head><body>
+<header class="wrap" id="home"><a class="brand" href="#home"><svg viewBox="0 0 48 48" aria-hidden="true"><g stroke="#284738" stroke-width="1.5" fill="none"><path d="M24 25C20 12 1 3 2 11Q4 27 16 27C-4 33 21 53 24 26C27 53 52 33 32 27Q44 27 46 11C47 3 28 12 24 25ZM19 9Q25 16 24 31M29 9Q23 16 24 31M5 13 23 26 15 38M43 13 25 26 33 38"/></g></svg>蝶翼图鉴</a><nav aria-label="主导航"><a href="#specimens">图版索引</a><a href="#read">观察手册</a><a class="primary" target="_blank" rel="noopener noreferrer" href="https://chengrenbaike.com/">成人百科 <small>18+</small><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a></nav></header>
+<main><section id="specimens" class="atlas wrap">
+<div class="index"><h1>图版索引</h1><button aria-pressed="true"><img src="blue.png" alt="">蓝闪蝶</button><button aria-pressed="false"><img src="orange.png" alt="">帝王蝶</button><button aria-pressed="false"><img src="yellow.png" alt="">金凤蝶</button></div>
+<figure class="plate"><img class="art" alt="蓝闪蝶的双翅泛着金属蓝光，外缘呈黑色" src="blue.png"><figcaption><button aria-label="上一只">←</button><span>Plate Ⅰ / Ⅲ</span><button aria-label="下一只">→</button></figcaption></figure>
+<div aria-live="polite"><article class="note" ><small>鳞翅目　/　蛱蝶科</small><h2>蓝闪蝶</h2><i lang="la">Morpho menelaus</i><h3>蓝色的光泽</h3><p>先看双翅中央大片的蓝色，再沿外缘找一圈深色窄边。雄蝶振翅时，从不同角度看，蓝光也会随之变化。</p><a href="https://www.nhm.ac.uk/discover/spotlight-blue-morpho.html" target="_blank" rel="noopener noreferrer">伦敦自然史博物馆 <svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a></article>
+<article class="note" hidden><small>鳞翅目　/　蛱蝶科</small><h2>帝王蝶</h2><i lang="la">Danaus plexippus</i><h3>像彩窗的翅脉</h3><p>从翅根向外看，黑色翅脉把橙色翅面分成一小格一小格。再看黑色外缘，沿边散布着白点。</p><a href="https://www.butterfliesandmoths.org/species/Danaus-plexippus" target="_blank" rel="noopener noreferrer">北美蝶蛾图鉴 <svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a></article>
+<article class="note" hidden><small>鳞翅目　/　凤蝶科</small><h2>金凤蝶</h2><i lang="la">Papilio machaon</i><h3>两条小尾巴</h3><p>顺着黄色翅面上的黑纹往下看，后翅外缘各伸出一条细尾。尾巴旁的蓝色斑带和红色斑点也值得细看。</p><a href="https://ionianbutterflyconservation.org/species.php?gen=Papilio&group=B&name=Papilio_machaon&sp=machaon" target="_blank" rel="noopener noreferrer">爱奥尼亚蝴蝶保护组织 <svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a></article></div></section>
+<section class="field" id="read"><div class="wrap guide"><div><h2>野外观察手册</h2><p>留意蝴蝶停在什么植物上，记下时间和地点。如果能拍到合翅和展翅两种姿态，回来就能对照翅面的差别。</p></div><div class="more"><a class="resource" target="_blank" rel="noopener noreferrer" href="https://www.inaturalist.org/observations?taxon_id=47224"><span><b>iNaturalist</b>查找附近的观察记录</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a>
+<a class="resource" target="_blank" rel="noopener noreferrer" href="https://www.gbif.org/"><span><b>GBIF</b>按学名查询分布数据</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a>
+<a class="resource" target="_blank" rel="noopener noreferrer" href="https://www.cvh.ac.cn/"><span><b>中国数字植物标本馆</b>对照蝴蝶停留的植物</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a>
+<a class="resource" target="_blank" rel="noopener noreferrer" href="https://eol.org/"><span><b>生命大百科</b>继续查阅物种资料</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a></div></div></section></main>
+<footer class="wrap"><span>蝶翼图鉴　插画仅作示意，鉴定请对照实物资料。</span><a href="#home">回到顶部 ↑</a></footer>
+<script>
+const items=[...document.querySelectorAll('.index button')], art=document.querySelector('.art');
+const alts=["蓝闪蝶的双翅泛着金属蓝光，外缘呈黑色","帝王蝶的橙色翅面被黑脉分隔，外缘带白点","金凤蝶的翅面黑黄相间，后翅带细尾和蓝红色斑纹"];
+let current=0;
+function select(i){
+ current=(i+items.length)%items.length;
+ items.forEach((b,j)=>b.setAttribute('aria-pressed',current===j));
+ document.querySelectorAll('.note').forEach((n,j)=>n.hidden=current!==j);
+ art.src=items[current].querySelector('img').src;
+ art.alt=alts[current];
+ document.querySelector('figcaption span').textContent='Plate '+['Ⅰ','Ⅱ','Ⅲ'][current]+' / Ⅲ';
+}
+items.forEach((b,i)=>b.onclick=()=>select(i));
+document.querySelectorAll('figcaption button').forEach((b,i)=>b.onclick=()=>select(current+(i?1:-1)));
+</script></body></html>
